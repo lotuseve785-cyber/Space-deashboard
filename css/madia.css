@@ -1,0 +1,45 @@
+@media (max-width:579px) {
+  nav{
+    width: 700px;
+  }
+  section{
+    width: 700px;
+    padding: 30px;
+  }
+  #img-space{
+    width: 400px;
+  }
+  #today{
+    width: 400px;
+  }
+  
+
+
+}
+@media (max-width: 1023px) {
+  button#btn {
+    display: block;
+  }
+
+  #sidebar {
+    width: 40%;
+  }
+
+  aside {
+    display: none;
+  }
+
+
+}
+
+@media (min-width: 1024px) {
+  button#btn {
+    display: none;
+  }
+  #img-space{
+    width: 500px;
+  }
+
+
+
+}

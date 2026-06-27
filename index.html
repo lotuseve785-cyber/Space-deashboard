@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>COSMOS Space Dashboard</title>
+    <link rel="icon" href="./image/saturn.png">
+    <!--bootstrap file-->
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+    <!--font awesome-->
+    <link rel="stylesheet" href="./fontawesom/css/all.min.css" />
+    <link rel="stylesheet" href="./fontawesom/css/all.css" />
+    <!--Font Google-->
+
+    <!--FILe CSS-->
+    <link rel="stylesheet" href="./css/style.css" />
+    <!--Media Query File-->
+    <link rel="stylesheet" href="./css/madia.css" />
+  </head>
+  <body>
+    <!--Start div-->
+    <div class="layout "id="layout">
+          <!--Start aside-->
+      <aside id="aside" class="bg-slate-900  border-700">
+      <!--start logo-->
+          <div class="top-logo  d-flex gap-4 p-3 border-b">
+            <div class="logo">
+              <i class="fa-solid fa-rocket bg-max fs-3 p-1 mt-2 rounded-2"></i>
+            </div>
+            <div class="name-logo">
+              <span class="color fs-5 fw-bold ">
+               COSMOS
+              </span> <br/>
+              <span class="slate-300 fw-bold fs-6">
+                Space Dashboard
+              </span>
+            </div>
+
+          </div>
+      <!--End Logo-->
+      <!--content body aside-->
+      <div class="content mt-3 border-b p-3 vh-100"id="body-aside">
+        <div class="item-one bg-item d-flex gap-3 a p-3 text-blue-400 rounded-3" id="item-one">
+
+ <i class="fa-solid fa-image mt-2 fs-5"></i>
+          <span class="fs-5 fw-bold">
+            Today in Space
+         </span>
+
+
+
+        </div>
+         <div class="item-two color-item mt-2 d-flex gap-4 p-3" id="item-two">
+
+          <i class="fa-solid fa-rocket mt-2  fs-5 "></i>
+          <span>
+         Lanches
+          </span>
+
+        </div>
+
+ <div class="item-three mt-2 d-flex gap-4  p-3" id="item-three">
+  <i class="fa-solid fa-globe fs-5 mt-2"></i>
+          <span>
+            Plantes
+ </span>
+
+        </div>
+      </div>
+
+ <div class="end" >
+  <div class="d-flex gap-3  p-3">
+    <div class="user">
+<i class="fa-solid fa-user bg-max  rounded-5"></i>
+    </div>
+    <div>
+      <span>
+        Space Explorer
+      </span>
+      <p>
+        explorer@cosmos.space
+      </p>
+    </div>
+    <diV>
+<i class="fa-solid fa-ellipsis-vertical fs-4 mt-3"></i>
+    </diV>
+
+  </div>
+
+        </div>
+
+      </aside>
+           <!--End aside-->
+           <!--Start main-->
+     <main class=" vh-100 " id="main">
+
+
+      <!--start header-->
+     <header>
+      <!--start nav-->
+     <nav class="navbar bg-slate-900  text-white border-b p-2">
+       <div class="container-fluid">
+        <div class="d-flex gap-2 mt-2">
+
+
+
+<div>
+  <button id="btn" class="  navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+</div>
+
+      <div>
+            <h2 class="fs-5 color fw-bold">
+            Space Explorer Dashboard
+
+          </h2>
+          <P class="slate-300  ">
+            Real-time space data from NASA & SpaceDevs
+          </P>
+      </div>
+      </div>
+         <div class="bg-slate-800 p-2 rounded-4 border-700">
+          <span class="slate-300">
+        <i class="fa-regular fa-circle-dot fa-beat-fade green"></i>
+            live Data |
+
+<i class="fa-solid fa-globe fs-6  text-blue-400 "></i>
+            8 Planets |
+
+            <i class="fa-solid fa-rocket purple-400"></i>
+            10 Lunches
+          </span>
+         </div>
+
+  </div>
+</nav>
+     </header>
+     <!--end header-->
+     <!--start section-hero -->
+<section class="section-hero bg-space vh-200" id="">
+      <div class="container p-3 ">
+        <div class="row" id="sectionToday">
+
+
+
+
+
+
+        </div>
+<div class="row p-2 d-none" id="sectionLanches">
+
+          <div class="top">
+            <h3 class="text-white fw-bold">
+              Upcoming Launches
+            </h3>
+            <p class="slate-500 fw-medium mt-2">
+              Real-time tracking of the next missions to space
+            </p>
+          </div>
+
+  <div class="card-one border-700 bg-slate-900 rounded-4 p-4">
+
+            <div class="row" id="top">
+
+            </div>
+
+          </div>
+          <div class="cards mt-5">
+            <div class="row d-flex" id="rows" >
+
+
+
+
+
+
+            </div>
+          </div>
+
+
+
+        </div>
+
+
+
+        <div class="row d-none p-2" id="planetsSection">
+          <h2 class="text-white">
+            Explore Our Solar System
+          </h2>
+          <p class="slate-300">
+            Discover the planets, moons, and celestial bodies in our cosmic neighborhood
+          </p>
+
+          <div class=" row   d-flex gap-2 mt-4 p-4" id="planets" >
+
+          </div>
+
+ <div class="row" id="information">
+
+
+         </div>
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="table mt-5">
+            <table border="1">
+              <thead class="text-white p-5">
+                <th class="start">
+                  Planet
+                </th>
+                <th>Distance (AU) </th>
+                <th>Diameter (km) </th>
+                <th>Mass (Earth=1) </th>
+                <th>Orbital Period </th>
+                <th>Moons</th>
+                <th>Type</th>
+                 </thead>
+            </table>
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+
+
+     </section>
+      </main>
+    </div>
+    </div>
+    <!---->
+<!--=================================================================================-->
+       <aside id="sidebar" class="vh-100  bg-slate-900  border-700">
+      <!--start logo-->
+          <div class="top-logo  d-flex gap-4 p-3 border-b">
+            <div class="logo">
+              <i class="fa-solid fa-rocket bg-max fs-3 p-1 mt-2 rounded-2"></i>
+            </div>
+            <div class="name-logo">
+              <span class="color fs-5 fw-bold ">
+               COSMOS
+              </span> <br/>
+              <span class="slate-300 fw-bold fs-6">
+                Space Dashboard
+              </span>
+            </div>
+
+          </div>
+      <!--End Logo-->
+      <!--content body aside-->
+      <div class="content mt-3 p-3"id="body-aside">
+        <div class="item-one d-flex gap-3 a p-3 text-blue-400 rounded-3" id="itemOne">
+
+ <i class="fa-solid fa-image mt-2 fs-5"></i>
+          <span class="fs-5 fw-bold">
+            Today in Space
+         </span>
+
+
+
+        </div>
+         <div class="item-two mt-2 d-flex gap-4 p-3" id="itemTwo">
+
+          <i class="fa-solid fa-rocket mt-2  fs-5 "></i>
+          <span>
+         Lanches
+          </span>
+
+        </div>
+
+ <div class="item-three mt-2 d-flex gap-4  p-3" id="itemThree">
+  <i class="fa-solid fa-globe fs-5 mt-2"></i>
+          <span>
+            Plantes
+ </span>
+
+        </div>
+      </div>
+
+      </aside>
+
+
+
+
+
+    <!--End layout-->
+    <script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

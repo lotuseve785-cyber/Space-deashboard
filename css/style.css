@@ -1,0 +1,374 @@
+/*root Color*/
+:root{
+      --font-sans: ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+    --font-mono: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+    --color-red-400: oklch(70.4% .191 22.216);
+    --color-yellow-400: oklch(85.2% .199 91.936);
+    --color-green-400: oklch(79.2% .209 151.711);
+    --color-green-500: oklch(72.3% .219 149.579);
+    --color-blue-400: oklch(70.7% .165 254.624);
+    --color-blue-500: oklch(62.3% .214 259.815);
+    --color-blue-600: oklch(54.6% .245 262.881);
+    --color-purple-400: oklch(71.4% .203 305.504);
+    --color-purple-500: oklch(62.7% .265 303.9);
+    --color-purple-600: oklch(55.8% .288 302.321);
+    --color-pruple: oklch(33.682% 0.16583 303.935);
+    --color-pink-400: oklch(71.8% .202 349.761);
+    --color-pink-500: oklch(65.6% .241 354.308);
+    --color-slate-300: oklch(86.9% .022 252.894);
+    --color-slate-400: oklch(70.4% .04 256.788);
+    --color-slate-500: oklch(55.4% .046 257.417);
+    --color-slate-600: oklch(44.6% .043 257.281);
+    --color-slate-700: oklch(37.2% .044 257.287);
+    --color-slate-800: oklch(27.9% .041 260.031);
+    --color-slate-900: rgb(15, 23, 43);
+    --color-black: #000;
+    --color-white: #fff;
+    --default-transition-timing-function: cubic-bezier(.4,0,.2,1);
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+    --color-space-dark: #0a0e27;
+    --color-space-blue: #1e3a8a;
+    --font-space: "Space Grotesk",sans-serif;
+    --font-inter: "Inter",sans-serif;
+
+}
+
+
+
+
+
+/*coloring classes*/
+.greem{
+color: var(--color-green-500);
+}
+.yellow{
+  color: var(--color-yellow-400);
+}
+.purple-500{
+  color: var(--color-purple-500);
+}
+.slate-400{
+  color: var(--color-slate-400);
+}
+.slate-300{
+  color: var(--color-slate-300);
+}
+.slate-500{
+color: var(--color-slate-500);
+}
+
+.text-blue-400{
+  color: var(--color-blue-400);
+  font-weight: bold;
+  font-size: large;
+}
+.color{
+   background: linear-gradient(to right,var(--color-blue-400),var(--color-purple-400),var(--color-pink-500));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+}
+.yellow{
+  color: var(--color-yellow-400);
+}
+.green{
+  color: var(--color-green-500);
+}
+.purple-400{
+  color: var(--color-purple-400);
+}
+
+/*----------------------------------------------------*/
+/*classes bg coloring*/
+.bg-max{
+  background: linear-gradient(var(--color-blue-600),var(--color-purple-400));
+  color:white;
+
+}
+
+
+.bg-slate-700{
+  background-color: var(--color-slate-700);
+}
+.bg-slate-800{
+  background-color: var(--color-slate-800);
+
+}
+.bg-slate-900{
+  background-color: var(--color-slate-900);
+}
+.bg-space{
+  background-color: var(--color-space-dark);
+}
+.bg-blue{
+  background-color: var(--color-blue-500);
+}
+
+/* classes border*/
+.border-800{
+  border: 2px solid var(--color-slate-800);
+}
+.border-700{
+  border: 1px solid var(--color-slate-700);
+}
+.border-b{
+  border-bottom: 1px solid var(--color-slate-800);
+
+}
+.user i{
+width: 50px;
+height: 50px;
+padding: 15px;
+
+}
+#sidebar{
+display: none;
+
+  z-index: 9999;
+  width: 25%;
+  position: absolute;
+ top: 1px;
+left: 0;
+min-height:100vh ;
+
+
+}
+
+.d-block{
+  display: block;
+
+}
+
+.black{
+  background-color: rgba(46, 45, 45, 0.788);
+  min-height: 100vh;
+}
+/*-----------------------------------------------------*/
+/* layout*/
+.layout{
+  display: flex;
+  justify-content: space-between;
+
+  width: 100%;
+}
+/*aside*/
+aside {
+  min-height: 200vh;
+  display: block;
+color: #fff;
+  width: 25%;
+}
+.bg-item{
+
+  background-color:oklch(56.564% 0.18303 258.851 / 0.205); ;
+}
+
+.color-item{
+  color: var(--color-slate-300);
+}
+/*end aside*/
+main{
+
+  width: 100%;
+}
+
+
+nav{
+  box-shadow:  0 0 7px var(--color-slate-800);
+  position: fixed;
+  top: o;
+  right: 0;
+  left: 0;
+}
+
+.navbar-toggler-icon{
+  color: white!important;
+}
+.section-hero{
+  min-height: 200vh;
+}
+#img-space{
+height: 500px;
+  width: 700px;
+  object-fit: cover;
+  position: relative;
+}
+
+#img-space:hover{
+  background-color: rgba(46, 43, 43, 0.39);
+
+
+
+}
+
+#view{
+  background-color: rgba(43, 41, 41, 0.589);
+  color: white;
+  border: 1px solid rgba(59, 58, 58, 0.808);
+  position: relative;
+  top: -100px;
+  width: 450px;
+  margin-left: 30px;
+
+
+}
+.view:hover{
+  background-color: #0a0e27;
+}
+
+.card-one:hover{
+  background: linear-gradient(200deg, var(--color-space-blue),var(--color-slate-900), var(--color-space-blue));
+  border: 4px solid var(--color-space-blue);
+}
+.info2 .col-lg-6:hover{
+  background-color: var(--color-space-blue) ;
+}
+.cards .top{
+
+  border-radius: 10px;
+}
+.images{
+   width: 400px;
+  object-fit: contain;
+  height: 260px;
+  background-color:#0a0e27;
+
+
+}
+.plan{
+ width: 430px;
+ height: 550px;
+ border-radius: 10px;
+}
+
+
+
+.cards button{
+  width: 250px;
+  border:  1px  solid var(--color-slate-800);
+  color: white;
+}
+.cards .end{
+  background-color: var(--color-slate-900);
+}
+
+.plantes div{
+  border: 1px solid var(--color-slate-700);
+  border-radius: 20px;
+}
+
+
+.info-today{
+  background-color: #0a0e27;
+  border: 1px solid var(--color-slate-700);
+  margin-top: 20px;
+  padding: 20px;
+}
+#planets{
+  text-align: center;
+}
+.planets{
+
+  width: 50px;
+}
+#planets .one{
+  border: 2px solid var(--color-slate-700);
+  width: 110px;
+  height: 150px;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+
+}
+#planets .one:hover{
+  border: 2px solid navy;
+
+}
+#planets img{
+transition: transform 0.4s ease;
+}
+#planets img:hover{
+ transform: scale(1.3);
+}
+
+.planetsSection .row .col-lg-7{
+  border: 2px solid var(--color-slate-700);
+  border:1px soild var(--coloe-slate-600);
+}
+
+.row.data .col-lg-6 div{
+  background-color:oklch(27.99% 0.0408 260.347 / 0.671) ;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+
+}
+.row.data .col-lg-6 div h5{
+
+  color: white;
+
+font-size: 20px;
+}
+.info-planet{
+  width: 200px;
+}
+
+.heart{
+  background-color: var(--color-slate-700);
+  color: blue;
+  width: 40px;
+  height: 30px;
+  padding: 5px;
+  border-radius: 10px;
+}
+.row.data .col-lg-6 span{
+  color: var(--color-slate-400);
+  font-weight: 600;
+  margin-top: 10px;
+}
+.dis{
+  border-bottom: 1px solid gainsboro;
+  padding: 5px;
+}
+#information .col-lg-4{
+
+
+
+  margin-left: 10px;
+}
+#information .col-lg-4 span{
+  color: var(--color-slate-500);
+
+}
+
+#information .col-lg-4 h6{
+
+  color: white;
+
+
+}
+.disc,
+.idea{
+  background-color:var(--color-slate-900);
+  color: #fff;
+  border: 2px solid var(--color-slate-700);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.idea span {
+
+  color: #fff;
+
+}
+
+.more{
+  background-color: var(--color-blue-400);
+  color: #fff;
+  border-radius: 20px;
+  padding: 10px;
+  border: 1px solid var(--color-blue-400);
+  width: 300px;
+  margin-top: 20px;
+}
